@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inner Forecast Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f5ef;
+      --card: rgba(255, 255, 255, 0.78);
+      --text: #242520;
+      --muted: #676b61;
+      --line: rgba(36, 37, 32, 0.12);
+      --accent: #4f766e;
+      --warm: #b98245;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101311;
+        --card: rgba(255, 255, 255, 0.08);
+        --text: #f2f0e9;
+        --muted: #b6b8ad;
+        --line: rgba(255, 255, 255, 0.14);
+        --accent: #8fbdb1;
+        --warm: #e0b174;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 18% 10%, rgba(143, 189, 177, 0.24), transparent 30rem),
+        radial-gradient(circle at 86% 18%, rgba(214, 174, 111, 0.2), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(840px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+
+    h1 {
+      margin: 8px 0 10px;
+      font-size: clamp(2.2rem, 8vw, 4.2rem);
+      line-height: 0.95;
+      letter-spacing: -0.055em;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.28rem;
+      letter-spacing: -0.02em;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 24px;
+      box-shadow: 0 18px 60px rgba(0, 0, 0, 0.08);
+      backdrop-filter: blur(18px);
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .notice {
+      border-color: color-mix(in srgb, var(--warm) 40%, var(--line));
+    }
+
+    .resource-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .resource {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .resource span {
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Inner Forecast</div>
+      <h1>Support</h1>
+      <p>Help for using Inner Forecast, managing reminders, and finding support resources.</p>
+    </header>
+
+    <div class="grid">
+      <section class="card notice">
+        <h2>Important</h2>
+        <p>Inner Forecast is a companion for everyday emotions, not a substitute for professional support. If you're going through something serious, please reach out to someone who can help.</p>
+      </section>
+
+      <section class="card">
+        <h2>Using Inner Forecast</h2>
+        <ul>
+          <li>Use the main slider to choose the weather condition that feels closest.</li>
+          <li>Set the intensity to show how strong that condition feels.</li>
+          <li>Add a note if you want context later, or skip it.</li>
+          <li>Open History to review your logs by calendar day.</li>
+          <li>Use the First Aid Kit for short grounding, breathing, and reflection tools.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Notifications</h2>
+        <p>You can enable or disable daily reminders in Settings. If enabled, choose the time you want Inner Forecast to remind you to log. Reminders are local notifications scheduled on your device.</p>
+        <p>If notifications are not appearing, check that notification permission is enabled for Inner Forecast in iOS Settings.</p>
+      </section>
+
+      <section class="card">
+        <h2>Privacy</h2>
+        <p>Inner Forecast stores your logs and settings on your device. It does not use accounts, analytics, ads, or third-party tracking.</p>
+        <p>Read the <a href="https://benjimanlofi.github.io/InnerForecast-Privacy/">Privacy Policy</a>.</p>
+      </section>
+
+      <section class="card">
+        <h2>Mental health support resources</h2>
+        <p>If you need urgent or professional support, these services may help:</p>
+        <div class="resource-list">
+          <a class="resource" href="https://www.mind.org.uk/information-support/guides-to-support-and-services/crisis-services-and-planning/how-to-get-help-in-a-mental-health-crisis/">
+            <strong>Mind crisis support</strong>
+            <span>UK guidance</span>
+          </a>
+          <a class="resource" href="https://www.samaritans.org/how-we-can-help/contact-samaritan/">
+            <strong>Samaritans</strong>
+            <span>UK and ROI: call 116 123</span>
+          </a>
+          <a class="resource" href="https://giveusashout.org/get-help-desktop/">
+            <strong>Shout 85258</strong>
+            <span>UK text support</span>
+          </a>
+          <a class="resource" href="https://988lifeline.org/">
+            <strong>988 Lifeline</strong>
+            <span>US crisis support</span>
+          </a>
+          <a class="resource" href="https://www.crisistextline.org/">
+            <strong>Crisis Text Line</strong>
+            <span>Text support options</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Contact</h2>
+        <p>me@benjilofi.com</p>
+      </section>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Inner Forecast. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
